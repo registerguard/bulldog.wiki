@@ -8,10 +8,17 @@ Once a build is no longer used then it should be pruned from repo; if one needs 
 
 ---
 
-### / 20130225 / 1 /
+### / 20130226 / 1 /
 
 1. [registerguard.com/rg/news/](http://www.registerguard.com/rg/news/)
 1. `dox/base_bulldog.html` on [projects.registerguard.com](http://projects.registerguard.com/pages/templates/bulldog/)
+
+---
+
+### / 20130225 / 1 /
+
+1. ~~[registerguard.com/rg/news/](http://www.registerguard.com/rg/news/)~~
+1. ~~`dox/base_bulldog.html` on [projects.registerguard.com](http://projects.registerguard.com/pages/templates/bulldog/)~~
 
 ---
 
