@@ -1,4 +1,4 @@
-## &gt;&gt; [[How to update the theme]] &lt;&lt;
+## &gt;&gt; [How to update the theme](https://github.com/registerguard/tracker/wiki/How-to-update-the-Bulldog-theme-on-live-site) &lt;&lt;
 
 ## Active build versions!
 
