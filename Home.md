@@ -1,4 +1,4 @@
-## [[How to update the theme]]
+## &gt;&gt; [[How to update the theme]] &lt;&lt;
 
 ## Active build versions!
 
