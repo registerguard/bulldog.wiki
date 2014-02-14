@@ -1,3 +1,5 @@
+## [[How to update the theme]]
+
 ## Active build versions!
 
 This page tracks which sites use which template build versions.
