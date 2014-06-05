@@ -6,7 +6,7 @@ This page tracks which sites use which template build versions.
 
 After every build, one should manually update each site's template(s) to the latest build version.
 
-Once a build is no longer used then it should be pruned from repo; if one needs to resurrect a pruned version, one can find the specific commit and go from there.
+~~Once a build is no longer used then it should be pruned from repo; if one needs to resurrect a pruned version, one can find the specific commit and go from there.~~
 
 ---
 
