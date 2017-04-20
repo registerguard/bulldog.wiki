@@ -13,3 +13,5 @@ What you need to know:
 * We go from -4 to positive 4 for order, which defaults to 0, just in case there's some crazy re-ordering needed (though it was not needed on the cannabis section front, I think we just used 1,2,3)
 
 For more, check out: https://github.com/registerguard/tracker/issues/627
+
+*** **[Known bugs](https://github.com/registerguard/tracker/issues/627#issuecomment-295956372)** ***
