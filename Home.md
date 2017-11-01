@@ -10,6 +10,16 @@ After every build, one should manually update each site's template(s) to the lat
 
 ---
 
+### / 20171101 / 1 /
+
+* [registerguard.com](https://github.com/registerguard/rg)
+* [Django-dox](https://github.com/registerguard/django-dox) - (templates/base_bulldog.html)
+  * Projects
+  * Go
+* [Marketplace](https://github.com/registerguard/marketplace) 
+
+---
+
 ### / 20150701 / 1 /
 
 1. [registerguard.com/rg/news/](http://www.registerguard.com/rg/news/)
