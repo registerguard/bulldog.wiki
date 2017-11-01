@@ -16,7 +16,8 @@ After every build, one should manually update each site's template(s) to the lat
 * [Django-dox](https://github.com/registerguard/django-dox) - (templates/base_bulldog.html)
   * Projects
   * Go
-* [Marketplace](https://github.com/registerguard/marketplace) 
+* [Marketplace](https://github.com/registerguard/marketplace)
+* [Special offer](http://projects.registerguard.com/pages/special-offer/) page and the [preview](http://projects.registerguard.com/pages/special-offer/preview/)
 
 ---
 
