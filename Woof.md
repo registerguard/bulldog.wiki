@@ -4,5 +4,5 @@ So woof.js gets called first and creates a window.WOOF object (right word?) with
 
 Then woof.mod.*.js get called and all those functions are "registered".
 
-Then woof.init.js "calls" them with `[.call()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Function/call)`
+Then woof.init.js "calls" them with [`.call()`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Function/call)
 
