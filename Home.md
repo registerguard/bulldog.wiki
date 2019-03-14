@@ -1,6 +1,6 @@
 ## &gt;&gt; [How to update the Bulldog theme on live site](https://github.com/registerguard/tracker/wiki/How-to-update-the-Bulldog-theme-on-live-site) &gt;&gt;
 
-## &gt;&gt; Stuff about static.registerguard.com &gt;&gt;
+## &gt;&gt; [Stuff about static.registerguard.com](https://github.com/registerguard/bulldog/wiki/Stuff-about-static.registerguard.com) &gt;&gt;
 
 ## Active build versions!
 
